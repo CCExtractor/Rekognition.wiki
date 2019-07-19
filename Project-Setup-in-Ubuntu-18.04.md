@@ -19,6 +19,7 @@
 	sudo apt install docker.io
 	sudo chmod 666 /var/run/docker.sock
 	docker pull tensorflow/serving:nightly-devel
+[commands to run it ](https://github.com/pymit/Rekognition/wiki/TensorFlow-Serving-with-Docker)
 ***
 
 # ReactJS setup for frontend 
@@ -28,7 +29,7 @@
 	sudo apt install npm
 	sudo npm install -g npm@latest
 	npm install
-
+	npm start
 ***
 
 # Downloading the models

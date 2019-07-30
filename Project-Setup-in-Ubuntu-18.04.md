@@ -1,3 +1,17 @@
+# Development Enironment setup
+
+Run the following command to setup the virtualenv.
+```
+pip3 install virtualenv
+virtualenv -p python3 myenv  
+source myenv/bin/activate
+```
+Clone the repo
+```
+git clone https://github.com/pymit/Rekognition
+cd Rekognition
+pip3 install -r requirements.txt
+```
 ***
 # Postgres setup
 
@@ -51,3 +65,27 @@
 	rm -rf __MACOSX
 
 ***
+
+### Finally 
+* Migrate
+
+    ```
+    python manage.py makemigrations
+    python manage.py migrate
+    ```
+* Staticfiles
+    ```
+    python manage.py collectstatic  --dry-run
+    ```
+
+##### install ffmpeg
+``` 
+sudo apt install ffmpeg
+```
+
+Start django application
+
+```
+python manage.py runserver 8000
+```
+Django app can be accessed at http://localhost:8000

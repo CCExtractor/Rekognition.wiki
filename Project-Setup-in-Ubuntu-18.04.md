@@ -51,6 +51,7 @@ pip3 install -r requirements.txt
 
 	cd media 
 	mkdir face
+	mkdir output
 	mkdir similarFace
 	cd ..
 	cd corelib

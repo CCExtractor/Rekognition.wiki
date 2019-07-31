@@ -48,7 +48,10 @@ pip3 install -r requirements.txt
 
 # Downloading the models
 //current directory  Rekognition
-
+	cd media 
+	mkdir face
+	mkdir similarFace
+	cd ..
 	cd corelib
 	cd model
 	mkdir facenet

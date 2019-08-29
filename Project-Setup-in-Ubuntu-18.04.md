@@ -28,13 +28,6 @@ pip3 install -r requirements.txt
 	ALTER USER admin CREATEDB;
 	ALTER DATABASE pmr OWNER TO admin;
 ***
-# TensorFlow Serving setup using Docker
-	sudo apt-get update
-	sudo apt install docker.io
-	sudo chmod 666 /var/run/docker.sock
-	docker pull tensorflow/serving:nightly-devel
-[commands to run it ](https://github.com/pymit/Rekognition/wiki/TensorFlow-Serving-with-Docker)
-***
 
 # ReactJS setup for frontend 
 
@@ -50,24 +43,31 @@ pip3 install -r requirements.txt
 //current directory  Rekognition
 
 	cd media 
-	mkdir face
-	mkdir output
-	mkdir similarFace
+	mkdir {face,output,similarFace}
 	cd ..
-	cd corelib
-	cd model
+	cd corelib/model
 	mkdir facenet
 	cd facenet
 	wget https://www.dropbox.com/s/jm8grrifh5yk7is/2017.zip?dl=1 -O 2017.zip
 	unzip 2017.zip
-	rm -rf __MACOSX
-	rm -rf 2017.zip
+	cd ..
 	mkdir tfs
 	cd tfs
-	wget https://www.dropbox.com/s/zzjzdvx6523am20/fer2013.zip?dl=1 -O fer2013.zip
-	unzip fer2013.zip
-	rm -rf fer2013.zip
-	rm -rf __MACOSX
+	wget https://www.dropbox.com/s/8hg4x8junhcmxbd/TFSModels.zip?dl=1 -O TFSModels.zip
+	unzip TFSModels.zip
+
+***
+# TensorFlow Serving setup using Docker
+	sudo apt-get update
+	sudo apt install docker.io
+	sudo chmod 666 /var/run/docker.sock
+	docker pull tensorflow/serving:nightly-devel
+
+` docker run -it -p 8500:8500 -p 8501:8501 -v  <absolute path to tfs model's parent directory>:/home/ tensorflow/serving:nightly-devel`
+
+then in docker shell, run the below command
+
+`tensorflow_model_server --port=8500 --rest_api_port=8501 --model_config_file=/home/configs/models.conf`
 
 ***
 

@@ -53,7 +53,7 @@ pip3 install -r requirements.txt
 	cd ..
 	mkdir tfs
 	cd tfs
-	wget https://www.dropbox.com/s/8hg4x8junhcmxbd/TFSModels.zip?dl=1 -O TFSModels.zip
+	wget https://www.dropbox.com/s/0b6yqn4yku96hg5/model_volume.zip?dl=1 -O TFSModels.zip
 	unzip TFSModels.zip
 
 ***

@@ -43,7 +43,7 @@ pip3 install -r requirements.txt
 //current directory  Rekognition
 
 	cd media 
-	mkdir {face,output,similarFace}
+	mkdir {face,output,similarFace,text}
 	cd ..
 	cd corelib/model
 	mkdir facenet

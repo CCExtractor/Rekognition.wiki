@@ -34,6 +34,13 @@ Breakdown of the work done before GSoC and the work done during GSoC is provided
 3. Work in the Pipeline
 * Converting corelib modeule into a PIP package (issue [#108](https://github.com/pymit/Rekognition/issues/108))
 
+## Blogs and Documentation
+1. [GSoC Chronicles](https://medium.com/@pulkitmishra/gsoc-chronicles-c4028634bf22)
+2. [GSoC Chronicles - Only Time Will Tell](https://medium.com/@pulkitmishra/gsoc-chronicles-only-time-will-tell-51966e55fa27)
+3. [GSoC Chronicles - Best Kept COde](https://medium.com/@pulkitmishra/gsoc-chronicles-best-kept-code-4893823d0f12)
+4. [GSoC Chronicles - commit the CRNN cometh the Text](https://medium.com/@pulkitmishra/gsoc-chronicles-commit-the-crnn-cometh-the-text-3eade47cf0c6)
+5. [GSoC Chronicles - Mightier than SSD](https://medium.com/@pulkitmishra/gsoc-chronicles-mightier-than-ssd-b89be236d852)
+
 ## Setting Up the project for development
 
 ### Setup the virtual environment
